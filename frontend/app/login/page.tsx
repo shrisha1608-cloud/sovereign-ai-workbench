@@ -70,6 +70,17 @@ export default function LoginPage() {
         {mode === 'signin' ? 'No account yet? ' : 'Already approved? '}
         <button className="link" onClick={() => switchTo(mode === 'signin' ? 'register' : 'signin')}>{mode === 'signin' ? 'Request an account' : 'Sign in'}</button>
       </p>
+      <div className="rounded-lg border border-slate-200 bg-slate-50 p-4 text-xs leading-relaxed text-slate-700">
+        <p className="font-semibold text-slate-900">On-premise deployment notice</p>
+        <p className="mt-1">
+          Sovereign AI Workbench has no hard-coded demo password by design. This Vercel URL hosts
+          the frontend interface; authentication, search, and local AI require the FastAPI backend
+          (PostgreSQL, Qdrant, and Ollama).
+        </p>
+        <p className="mt-2 font-mono text-[11px] text-slate-800">
+          docker compose exec backend python -m app.create_admin you@company.com
+        </p>
+      </div>
     </div>
   );
 }
