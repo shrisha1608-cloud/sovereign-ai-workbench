@@ -1,0 +1,23 @@
+FEED PUMP FP-200 OPERATING MANUAL
+
+Operating limits
+The drive-end bearing temperature must stay below 82 degrees Celsius in continuous operation. The pump trips automatically at 95 degrees Celsius.
+Overall vibration on the bearing housing must not exceed 4.5 mm/s RMS. Above 7.1 mm/s RMS, stop the pump immediately.
+The minimum continuous flow is 45 cubic metres per hour. Running below it overheats the water in the casing.
+The rated discharge pressure is 148 bar at 2980 revolutions per minute.
+
+Start-up
+Open the suction valve fully. Keep the discharge valve closed. Vent the casing until water runs without bubbles.
+Warm the casing for at least 40 minutes before the first start of the day. The temperature difference between the top and the bottom of the casing must be below 15 degrees Celsius.
+Start the auxiliary oil pump and wait until the oil pressure reaches 1.8 bar.
+
+Lubrication
+Use turbine oil ISO VG 46. Change the oil every 4000 operating hours or once a year, whichever comes first.
+Take an oil sample every 500 operating hours. Replace the oil if the water content is above 200 ppm.
+
+Mechanical seal
+The seal flush flow must be 12 litres per minute. A leakage of up to 5 millilitres per hour is normal.
+Replace the seal if the leakage exceeds 30 millilitres per hour.
+
+Coupling
+Align the coupling with a laser. The permitted parallel offset is 0.05 mm. Check the alignment again after the pump has reached operating temperature.

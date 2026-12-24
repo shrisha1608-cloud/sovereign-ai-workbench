@@ -1,0 +1,14 @@
+BELT CONVEYOR BC-12 MAINTENANCE PLAN
+
+Belt
+The belt is 1200 mm wide and runs at 1.6 metres per second. Tension the belt when the sag between two rollers is more than 2 percent of the roller distance.
+Replace the belt when the cover is worn down to 3 mm. Track the belt only while it runs empty.
+
+Drive
+The drive gearbox holds 22 litres of mineral oil ISO VG 320. Change the oil every 8000 operating hours.
+The bearing temperature of the drive drum must stay below 70 degrees Celsius. The vibration limit is 6.3 mm/s RMS.
+The backstop must be tested once a month with a loaded belt.
+
+Safety
+The pull cord runs along both sides. Test it at the start of every week. After a pull cord stop, walk along the whole belt before you reset it.
+Never remove material from a moving belt. Lock the drive before you clean under the belt.

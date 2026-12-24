@@ -1,0 +1,8 @@
+RULES FOR THE ELECTRICAL ROOM E-1
+
+Only qualified electricians and persons they accompany may enter. Keep the door closed. The key is kept at the gate house.
+Before work on the 6 kV switchgear: disconnect, secure against switching on, check that there is no voltage, earth and short-circuit, cover live parts nearby.
+The transformer oil temperature alarm is set to 85 degrees Celsius and the trip to 95 degrees Celsius.
+The battery room needs an air flow of 120 cubic metres per hour because the batteries release hydrogen. Smoking and open flames are forbidden.
+Thermal images of all cable connections are taken every year. A connection that is 30 kelvin hotter than its neighbours must be repaired within a week.
+The emergency generator is started for a test on the first Tuesday of each month and runs for one hour under load.

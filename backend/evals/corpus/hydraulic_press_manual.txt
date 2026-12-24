@@ -1,0 +1,9 @@
+HYDRAULIC PRESS HP-22 MANUAL
+
+The press force is 4000 kilonewtons. The working pressure of the hydraulic system is 280 bar and the relief valve is set to 310 bar.
+The oil tank holds 900 litres of hydraulic oil HLP 46. The oil temperature must be between 35 and 55 degrees Celsius.
+Filter the oil to cleanliness class 18/16/13. Change the return filter when the indicator turns red.
+Check the light curtain before every shift with the test rod. The press must stop within 180 milliseconds.
+Relieve the pressure of the accumulator before you open any hydraulic line. The accumulator is charged with nitrogen to 160 bar.
+Seal kits for the main cylinder have a delivery time of 5 weeks.
+Two persons must be present when the die is changed. The heaviest die weighs 3.2 tonnes.

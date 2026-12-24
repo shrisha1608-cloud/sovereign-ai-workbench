@@ -1,0 +1,86 @@
+# Only the web interface is published. Everything else is reachable inside the
+# compose network only. Secrets come from .env (copy .env.example to .env first).
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: sovereign-postgres
+    environment:
+      POSTGRES_USER: sovereign
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: sovereign_db
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sovereign -d sovereign_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: sovereign-qdrant
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: sovereign-ollama
+    volumes:
+      - ollama_data:/root/.ollama
+    # Uncomment deploy section below for GPU acceleration when NVIDIA Container Toolkit is installed:
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: sovereign-backend
+    environment:
+      - DATABASE_URL=postgresql://sovereign:${POSTGRES_PASSWORD}@postgres:5432/sovereign_db
+      - JWT_SECRET=${JWT_SECRET:?Set JWT_SECRET in .env}
+      - AUDIT_KEY=${AUDIT_KEY:-}
+      - QDRANT_URL=http://qdrant:6333
+      - AI_BASE_URL=http://ollama:11434
+      - TEXT_MODEL=${TEXT_MODEL:-qwen2.5:latest}
+      - VISION_MODEL=${VISION_MODEL:-llava:latest}
+      - ALLOW_EXTERNAL_APIS=false
+      - DEMO_MODE=${DEMO_MODE:-false}
+      - MAX_UPLOAD_MB=${MAX_UPLOAD_MB:-50}
+    depends_on:
+      postgres:
+        condition: service_healthy
+      qdrant:
+        condition: service_started
+    volumes:
+      - ./data:/app/data
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        # Used by the Next.js server inside the compose network, not by the browser
+        BACKEND_URL: http://backend:8000
+    container_name: sovereign-frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
+  qdrant_data:
+  ollama_data:

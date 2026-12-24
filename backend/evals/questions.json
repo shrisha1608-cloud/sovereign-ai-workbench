@@ -1,0 +1,254 @@
+[
+ {
+  "id": "A01",
+  "question": "How hot may the feed pump bearing get while it runs?",
+  "document": "feed_pump_manual.txt",
+  "must_contain": "82"
+ },
+ {
+  "id": "A02",
+  "question": "At what bearing temperature does FP-200 shut itself down?",
+  "document": "feed_pump_manual.txt",
+  "must_contain": "95"
+ },
+ {
+  "id": "A03",
+  "question": "What vibration level means I have to stop the feed pump?",
+  "document": "feed_pump_manual.txt",
+  "must_contain": "7.1"
+ },
+ {
+  "id": "A04",
+  "question": "What is the lowest flow the feed pump can run at?",
+  "document": "feed_pump_manual.txt",
+  "must_contain": "45"
+ },
+ {
+  "id": "A05",
+  "question": "Which oil goes into the FP-200 pump?",
+  "document": "feed_pump_manual.txt",
+  "must_contain": "ISO VG 46"
+ },
+ {
+  "id": "A06",
+  "question": "How often do we change the feed pump oil?",
+  "document": "feed_pump_manual.txt",
+  "must_contain": "4000"
+ },
+ {
+  "id": "A07",
+  "question": "How long must the pump casing be warmed up before starting?",
+  "document": "feed_pump_manual.txt",
+  "must_contain": "40"
+ },
+ {
+  "id": "A08",
+  "question": "How much seal leakage is normal on the feed pump?",
+  "document": "feed_pump_manual.txt",
+  "must_contain": "5 millilitres"
+ },
+ {
+  "id": "A09",
+  "question": "What is the allowed coupling misalignment?",
+  "document": "feed_pump_manual.txt",
+  "must_contain": "0.05"
+ },
+ {
+  "id": "A10",
+  "question": "How much water in the oil is too much?",
+  "document": "feed_pump_manual.txt",
+  "must_contain": "200 ppm"
+ },
+ {
+  "id": "A11",
+  "question": "Who is allowed to release the compressor after maintenance?",
+  "document": "compressor_safety.txt",
+  "must_contain": "shift supervisor"
+ },
+ {
+  "id": "A12",
+  "question": "How long should I wait before opening the compressor housing?",
+  "document": "compressor_safety.txt",
+  "must_contain": "20 minutes"
+ },
+ {
+  "id": "A13",
+  "question": "At what pressure does the AC-31 relief valve open?",
+  "document": "compressor_safety.txt",
+  "must_contain": "11.5"
+ },
+ {
+  "id": "A14",
+  "question": "Where does the condensate from the air receiver go?",
+  "document": "compressor_safety.txt",
+  "must_contain": "blue collection tank"
+ },
+ {
+  "id": "A15",
+  "question": "How loud is the compressor?",
+  "document": "compressor_safety.txt",
+  "must_contain": "94"
+ },
+ {
+  "id": "A16",
+  "question": "Which valve do I use to bleed the receiver?",
+  "document": "compressor_safety.txt",
+  "must_contain": "V-12"
+ },
+ {
+  "id": "A17",
+  "question": "What damage was found on the gearbox teeth?",
+  "document": "gearbox_inspection_report.txt",
+  "must_contain": "pitting"
+ },
+ {
+  "id": "A18",
+  "question": "How much load can GB-07 carry until it is repaired?",
+  "document": "gearbox_inspection_report.txt",
+  "must_contain": "80 percent"
+ },
+ {
+  "id": "A19",
+  "question": "How did the iron content in the gearbox oil change?",
+  "document": "gearbox_inspection_report.txt",
+  "must_contain": "142"
+ },
+ {
+  "id": "A20",
+  "question": "What is the lead time for the new intermediate gear?",
+  "document": "gearbox_inspection_report.txt",
+  "must_contain": "14 weeks"
+ },
+ {
+  "id": "A21",
+  "question": "When must the gearbox oil be analysed again?",
+  "document": "gearbox_inspection_report.txt",
+  "must_contain": "6 weeks"
+ },
+ {
+  "id": "A22",
+  "question": "What pH should the cooling tower water have?",
+  "document": "cooling_tower_water.txt",
+  "must_contain": "7.8"
+ },
+ {
+  "id": "A23",
+  "question": "What do we do if legionella reaches 10000 CFU?",
+  "document": "cooling_tower_water.txt",
+  "must_contain": "health authority"
+ },
+ {
+  "id": "A24",
+  "question": "When should the cooling tower fan be switched off in winter?",
+  "document": "cooling_tower_water.txt",
+  "must_contain": "minus 5"
+ },
+ {
+  "id": "A25",
+  "question": "How much oil does the fan gearbox of CT-2 need?",
+  "document": "cooling_tower_water.txt",
+  "must_contain": "9 litres"
+ },
+ {
+  "id": "A26",
+  "question": "What is the highest melt temperature for steel?",
+  "document": "furnace_shift_notes.txt",
+  "must_contain": "1650"
+ },
+ {
+  "id": "A27",
+  "question": "When does the induction furnace need a new lining?",
+  "document": "furnace_shift_notes.txt",
+  "must_contain": "60 mm"
+ },
+ {
+  "id": "A28",
+  "question": "What should I do when the earth leakage alarm goes off?",
+  "document": "furnace_shift_notes.txt",
+  "must_contain": "emergency pit"
+ },
+ {
+  "id": "A29",
+  "question": "Why must scrap be dry?",
+  "document": "furnace_shift_notes.txt",
+  "must_contain": "steam explosion"
+ },
+ {
+  "id": "A30",
+  "question": "Which crane licence is needed at the furnace?",
+  "document": "furnace_shift_notes.txt",
+  "must_contain": "K2"
+ },
+ {
+  "id": "A31",
+  "question": "Where is the mechanical seal cartridge stored?",
+  "document": "spare_parts.csv",
+  "must_contain": "A3"
+ },
+ {
+  "id": "A32",
+  "question": "How many breather filters do we have in stock?",
+  "document": "spare_parts.csv",
+  "must_contain": "BF-20"
+ },
+ {
+  "id": "N01",
+  "question": "What is the torque for the FP-200 casing bolts?",
+  "document": null
+ },
+ {
+  "id": "N02",
+  "question": "Who is the manufacturer of the air compressor AC-31?",
+  "document": null
+ },
+ {
+  "id": "N03",
+  "question": "What does the intermediate gear for GB-07 cost?",
+  "document": null
+ },
+ {
+  "id": "N04",
+  "question": "How many people work the night shift?",
+  "document": null
+ },
+ {
+  "id": "N05",
+  "question": "What is the capital of Australia?",
+  "document": null
+ },
+ {
+  "id": "N06",
+  "question": "How do I reset the password of the plant Wi-Fi?",
+  "document": null
+ },
+ {
+  "id": "N07",
+  "question": "What is the power consumption of the induction furnace in kilowatts?",
+  "document": null
+ },
+ {
+  "id": "N08",
+  "question": "When was the cooling tower CT-2 built?",
+  "document": null
+ },
+ {
+  "id": "N09",
+  "question": "What are the rules for parental leave?",
+  "document": null
+ },
+ {
+  "id": "N10",
+  "question": "How do I bake sourdough bread?",
+  "document": null
+ },
+ {
+  "id": "N11",
+  "question": "Which robot arm welds the frames?",
+  "document": null
+ },
+ {
+  "id": "N12",
+  "question": "What is the warranty period of the feed pump?",
+  "document": null
+ }
+]

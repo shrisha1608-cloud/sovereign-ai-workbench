@@ -1,0 +1,16 @@
+STEAM BOILER SB-5 OPERATING RULES
+
+Pressure and temperature
+The working pressure is 16 bar. The safety valves open at 18 bar. The steam temperature is 204 degrees Celsius at working pressure.
+The feed water must be at least 103 degrees Celsius hot and contain less than 0.02 mg of oxygen per litre.
+The low water alarm sounds at 40 percent of the gauge glass. At 25 percent the burner switches off by itself. Never add cold water to a boiler that has run dry.
+
+Daily work
+Blow down the boiler once per shift for 15 seconds. Test the low water cut-off every day. Write the result in the boiler log.
+Check the flue gas temperature. A rise of 30 degrees Celsius above the clean value means that the tubes need cleaning.
+
+Water quality
+The pH of the boiler water must be between 10.5 and 11.5. The conductivity limit is 5000 microsiemens per centimetre.
+
+Licence
+Only persons with a boiler attendant certificate may start the boiler. An independent inspector examines the boiler every two years.

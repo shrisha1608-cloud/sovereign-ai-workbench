@@ -1,0 +1,15 @@
+INSPECTION REPORT GEARBOX GB-07
+Date: 14 March 2026. Inspector: contractor team B.
+
+Findings
+Tooth flank 11 on the intermediate gear shows pitting over about 8 percent of its surface. The high-speed pinion shows light polishing without wear.
+Iron content in the oil sample was 142 ppm. The previous sample from September 2025 showed 61 ppm.
+The breather filter was blocked and has been replaced.
+The input shaft seal shows slight weeping. No action is needed now.
+
+Assessment
+The pitting is progressing. The gearbox may continue to run with a load limit of 80 percent.
+
+Actions
+Repeat the oil analysis after 6 weeks. Repeat the borescope inspection within 3 months.
+Order an intermediate gear with part number 7741-B. The delivery time is 14 weeks.

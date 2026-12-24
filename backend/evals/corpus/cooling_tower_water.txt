@@ -1,0 +1,16 @@
+COOLING TOWER CT-2: WATER TREATMENT PLAN
+
+Target values
+Keep the pH between 7.8 and 8.6. Conductivity must stay below 2400 microsiemens per centimetre.
+Free chlorine: 0.5 mg per litre, measured daily at the return line.
+
+Legionella
+Take a sample every three months. At 1000 colony forming units per 100 millilitres, increase the biocide dose and sample again within a week.
+At 10000 colony forming units per 100 millilitres, shut the tower down and inform the health authority without delay.
+
+Blowdown
+The blowdown valve opens automatically when the conductivity limit is reached. Clean the conductivity probe every month.
+
+Fan
+The fan gearbox takes 9 litres of synthetic oil ISO VG 220. Check the blade angle once a year. The set angle is 12 degrees.
+Switch the fan off when the outdoor temperature falls below minus 5 degrees Celsius to prevent ice on the blades.

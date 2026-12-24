@@ -1,0 +1,8 @@
+WATER CHILLER WC-9 SERVICE SHEET
+
+The chiller holds 84 kg of refrigerant R-1234ze. The leak alarm reacts at 200 ppm in the room air. Leave the room when the alarm sounds.
+The evaporator outlet is set to 6 degrees Celsius. The compressor of the chiller stops when the outlet falls below 3 degrees Celsius to prevent freezing.
+The condenser needs 95 cubic metres of cooling water per hour. Clean the condenser tubes when the approach temperature is above 4 kelvin.
+Take an oil sample from the screw compressor once a year. Replace the oil filter when the pressure drop is above 1 bar.
+A certified refrigeration technician must carry out every repair of the refrigerant circuit.
+The noise level next to the chiller is 81 decibels.

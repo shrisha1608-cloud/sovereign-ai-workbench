@@ -1,0 +1,9 @@
+INDUCTION FURNACE IF-4: SHIFT HANDOVER RULES
+
+The maximum melt temperature is 1580 degrees Celsius for grey iron and 1650 degrees Celsius for steel.
+Measure the lining thickness every Monday. Reline the furnace when the lining is thinner than 60 mm.
+If the earth leakage alarm sounds, switch off the power and empty the furnace into the emergency pit. Do not restart before an electrician has measured the lining.
+The cooling water inlet must be colder than 35 degrees Celsius. The water flow alarm is set to 180 litres per minute.
+Never charge wet or oily scrap: it can cause a steam explosion.
+Crane operators must have the licence class K2. The ladle carries at most 6 tonnes.
+Report every near miss in the yellow book before the end of the shift.

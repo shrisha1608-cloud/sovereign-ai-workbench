@@ -1,0 +1,20 @@
+SAFETY PROCEDURE: AIR COMPRESSOR AC-31
+
+Before maintenance
+1. Tell the control room and get a signed work permit.
+2. Stop the compressor and open the main disconnect switch.
+3. Apply your personal lock and tag to the disconnect switch. Each person applies their own lock.
+4. Close the discharge valve and bleed the receiver to zero pressure through valve V-12.
+5. Wait 20 minutes for the internal parts to cool before you open the housing.
+
+Protective equipment
+Wear safety glasses, hearing protection and cut-resistant gloves. The noise level next to the running compressor is 94 decibels.
+
+Pressure relief valve
+The relief valve opens at 11.5 bar. Test it every six months by pulling the ring. Never adjust the valve on site: send it to the certified workshop.
+
+Condensate
+Drain the receiver every shift. Condensate contains oil and must go into the blue collection tank, not into the floor drain.
+
+After maintenance
+Remove all tools. Each person removes their own lock. Only the shift supervisor may release the compressor for operation.
