@@ -6,7 +6,7 @@ RUN npm ci
 COPY . .
 # Rewrites are fixed at build time (see next.config.js)
 ARG BACKEND_URL=http://backend:8000
-RUN BACKEND_URL="$BACKEND_URL" npm run build && npm prune --omit=dev
+RUN BACKEND_URL="$BACKEND_URL" npm run build && npm prune --omit=dev && mkdir -p /app/public
 
 FROM node:22-alpine
 WORKDIR /app
