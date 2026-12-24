@@ -72,4 +72,4 @@ jobs:
         run: |
           printf 'JWT_SECRET=%s\nPOSTGRES_PASSWORD=%s\n' "$(openssl rand -hex 32)" "$(openssl rand -hex 16)" > .env
           docker compose up --build --wait --no-deps postgres qdrant backend frontend
-          curl -fsS http://localhost:3000/login > /dev/null
+          curl --retry 15 --retry-delay 2 --retry-connrefused --retry-all-errors -fsS http://localhost:3000/login > /dev/null
