@@ -70,15 +70,16 @@ export default function LoginPage() {
         {mode === 'signin' ? 'No account yet? ' : 'Already approved? '}
         <button className="link" onClick={() => switchTo(mode === 'signin' ? 'register' : 'signin')}>{mode === 'signin' ? 'Request an account' : 'Sign in'}</button>
       </p>
-      <div className="rounded-lg border border-slate-200 bg-slate-50 p-4 text-xs leading-relaxed text-slate-700">
-        <p className="font-semibold text-slate-900">On-premise deployment notice</p>
-        <p className="mt-1">
-          Sovereign AI Workbench has no hard-coded demo password by design. This Vercel URL hosts
-          the frontend interface; authentication, search, and local AI require the FastAPI backend
-          (PostgreSQL, Qdrant, and Ollama).
+      <div className="panel space-y-2 border-slate-200 bg-slate-50/80 text-xs text-slate-600">
+        <p className="font-semibold text-slate-800">On-premise deployment notice</p>
+        <p>
+          Sovereign AI Workbench has no hardcoded public credentials. Accounts are created inside your own deployment using:
         </p>
-        <p className="mt-2 font-mono text-[11px] text-slate-800">
+        <code className="block rounded bg-slate-900 px-2.5 py-1.5 font-mono text-[11px] text-slate-100">
           docker compose exec backend python -m app.create_admin you@company.com
+        </code>
+        <p>
+          This hosted URL previews the frontend UI. Full authentication, document indexing, Qdrant search, and local Ollama answers require the FastAPI backend.
         </p>
       </div>
     </div>
